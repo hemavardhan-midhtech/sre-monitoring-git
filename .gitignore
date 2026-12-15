@@ -1,0 +1,6 @@
+logs/
+reports/
+backups/
+*.lock
+.env
+config.txt
