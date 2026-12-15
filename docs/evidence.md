@@ -51,13 +51,13 @@ Precise earlier backup failure cause was not established. The final locked manua
 
 | Event | Actual evidence |
 | --- | --- |
-| Initial source commit | [d089e55](../../commit/d089e5572bae6c2a8bfc67586026761834bb2df4) |
-| Feature A, 85% | [bb10d2f](../../commit/bb10d2fc6ba12c4bf39ec30459c3a32d644cacec) |
-| PR #1 merged | [Pull request #1](../../pull/1) · [changed files](../../pull/1/files) |
-| Competing feature, 90% | [3d441cd](../../commit/3d441cd5728785a2fbd56aeba88141f108a96afe) |
-| Conflict resolution merge | [5d15313](../../commit/5d15313eaa330b6b4ebbc32a4c7872f82e6ad0c5) |
-| PR #2 merged | [Pull request #2](../../pull/2) · [changed files](../../pull/2/files) |
-| Merge commit on main | [06b88f5](../../commit/06b88f559694a3d86f96b9c670b09f2594490cf8) |
+| Initial source commit | [d089e55](https://github.com/hemavardhan-midhtech/sre-monitoring-git/commit/d089e5572bae6c2a8bfc67586026761834bb2df4) |
+| Feature A, 85% | [bb10d2f](https://github.com/hemavardhan-midhtech/sre-monitoring-git/commit/bb10d2fc6ba12c4bf39ec30459c3a32d644cacec) |
+| PR #1 merged | [Pull request #1](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/1) · [changed files](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/1/files) |
+| Competing feature, 90% | [3d441cd](https://github.com/hemavardhan-midhtech/sre-monitoring-git/commit/3d441cd5728785a2fbd56aeba88141f108a96afe) |
+| Conflict resolution merge | [5d15313](https://github.com/hemavardhan-midhtech/sre-monitoring-git/commit/5d15313eaa330b6b4ebbc32a4c7872f82e6ad0c5) |
+| PR #2 merged | [Pull request #2](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/2) · [changed files](https://github.com/hemavardhan-midhtech/sre-monitoring-git/pull/2/files) |
+| Merge commit on main | [06b88f5](https://github.com/hemavardhan-midhtech/sre-monitoring-git/commit/06b88f559694a3d86f96b9c670b09f2594490cf8) |
 
 **Observed conflict:** PR #2 was initially reported non-mergeable; the two branches changed the same threshold from 80% to 85% and 90%. Both PRs are now merged. At verification, main contains 90%.
 
