@@ -1,5 +1,5 @@
 #!/bin/bash
-threshold=80
+threshold=90
 usage=$(df -P / | awk 'NR==2 {print $5}' | tr -d '%')
 if [ -z "$usage" ]; then
     echo "ERROR: Unable to read disk usage."
